@@ -1,10 +1,10 @@
 <h1 align="center">Hi, I'm Boran 👋</h1>
-<p align="center">Computer Engineer — Web · Applications · Systems · Game Development</p>
+<p align="center">Developer — Web · Applications · Systems · Game Development</p>
 
 ---
 
 ### About me
-Computer engineer building software across the stack: websites, applications, systems and games.
+Developer building software across the stack: websites, applications, systems and games.
 
 - 🌐 **Websites:** I design and build websites end to end, from the interface to the backend.
 - 💻 **Applications:** I develop desktop programs and tools that solve real, everyday problems.
