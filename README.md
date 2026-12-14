@@ -27,13 +27,6 @@ Developer building software across the stack: websites, applications, systems an
   <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows"/>
 </p>
 
-### What I do
-| Area | Focus |
-|---|---|
-| Web | Websites, web apps and their backends |
-| Software | Desktop applications and developer tools |
-| Systems | Services, automation and infrastructure |
-| Games | Game development, gameplay systems and mods |
 
 ---
 <p align="center"><i>Open to collaboration — feel free to reach out.</i></p>
